@@ -1887,6 +1887,27 @@ var gameData = [
 		icon: "persona5-the-phantom-x-tw"
 	},
 	{
+		game: "Petit Planet",
+		server: "America",
+		timezone: "Etc/GMT+5",
+		dailyReset: "06:00",
+		icon: "petit-planet"
+	},
+	{
+		game: "Petit Planet",
+		server: "Asia",
+		timezone: "Etc/GMT-8",
+		dailyReset: "06:00",
+		icon: "petit-planet"
+	},
+	{
+		game: "Petit Planet",
+		server: "Europe",
+		timezone: "Etc/GMT-1",
+		dailyReset: "06:00",
+		icon: "petit-planet"
+	},
+	{
 		game: "Phantasy Star Online 2: New Genesis",
 		server: "Global",
 		timezone: "America/Los_Angeles",
