@@ -217,6 +217,13 @@ var gameData = [
 		icon: "azur-lane-cn-jp"
 	},
 	{
+		game: "Azur Promilia",
+		server: "JP",
+		timezone: "Asia/Tokyo",
+		dailyReset: "05:00",
+		icon: "azur-promilia"
+	},
+	{
 		game: "BanG Dream! Girls Band Party!",
 		server: "EN",
 		timezone: "Etc/UTC",
