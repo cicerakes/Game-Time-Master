@@ -2211,6 +2211,34 @@ var gameData = [
 		icon: "silver-and-blood"
 	},
 	{
+		game: "Silver Palace",
+		server: "Americas",
+		timezone: "Etc/GMT+5",
+		dailyReset: "04:00",
+		icon: "silver-palace"
+	},
+	{
+		game: "Silver Palace",
+		server: "Asia",
+		timezone: "Etc/GMT+8",
+		dailyReset: "04:00",
+		icon: "silver-palace"
+	},
+	{
+		game: "Silver Palace",
+		server: "Europe",
+		timezone: "Etc/GMT-1",
+		dailyReset: "04:00",
+		icon: "silver-palace"
+	},
+	{
+		game: "Silver Palace",
+		server: "HK, MO, TW",
+		timezone: "Etc/GMT-8",
+		dailyReset: "04:00",
+		icon: "silver-palace"
+	},
+	{
 		game: "Skullgirls",
 		server: "Global",
 		timezone: "America/Los_Angeles",
