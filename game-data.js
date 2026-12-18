@@ -641,6 +641,13 @@ var gameData = [
 		icon: "echocalypse"
 	},
 	{
+		game: "Echoes of Vision",
+		server: "CN",
+		timezone: "Etc/GMT-8",
+		dailyReset: "04:00",
+		icon: "echoes-of-vision"
+	},
+	{
 		game: "Egg, Inc.",
 		server: "Global",
 		timezone: "America/Los_Angeles",
