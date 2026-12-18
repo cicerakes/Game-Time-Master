@@ -2220,7 +2220,7 @@ var gameData = [
 	{
 		game: "Silver Palace",
 		server: "Asia",
-		timezone: "Etc/GMT+8",
+		timezone: "Etc/GMT-8",
 		dailyReset: "04:00",
 		icon: "silver-palace"
 	},
