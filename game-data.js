@@ -2393,6 +2393,13 @@ var gameData = [
 		icon: "sword-x-staff"
 	},
 	{
+		game: "Tama Colle",
+		server: "JP",
+		timezone: "Asia/Tokyo",
+		dailyReset: "00:00",
+		icon: "tama-colle"
+	},
+	{
 		game: "Tears of Themis",
 		server: "Global",
 		timezone: "Etc/GMT-9",
